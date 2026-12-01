@@ -1,5 +1,7 @@
 EventHub – (Fathima Shaheeka) 
+
 My Goals for This Month
+
 
 Skills 
 
@@ -13,8 +15,11 @@ Skills
 
 • Build a Next.js app and put it on the internet.
 
+
 Habits 
+
 • Explain every line of my code without using AI. 
+
 • Work with my team using Git (branches, pull requests, code reviews).
 
 Setup Notes 
