@@ -1,9 +1,8 @@
-EventHub – (Fathima Shaheeka) 
+##**EventHub – (Fathima Shaheeka) **
 
-My Goals for This Month
+##**My Goals for This Month**
 
-
-Skills 
+##**Skills **
 
 • Build web pages that fit different screen sizes using basic HTML and CSS.
 
@@ -15,20 +14,22 @@ Skills
 
 • Build a Next.js app and put it on the internet.
 
-
-Habits 
+##**Habits **
 
 • Explain every line of my code without using AI. 
 
 • Work with my team using Git (branches, pull requests, code reviews).
 
-Setup Notes 
+##**Setup Notes **
 • Node.js 
-• Code Editor: VS Code 
-• Git & Github 
-• Project Tool: Vite
 
-How to Run This Project
+• Code Editor: VS Code 
+
+• Git & Github 
+
+• Vite
+
+##**How to Run This Project**
 
 1. Install Node.js LTS version.
 2. Open the project in VS code.
