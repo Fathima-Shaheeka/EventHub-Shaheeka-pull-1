@@ -2,10 +2,15 @@ EventHub – (Fathima Shaheeka)
 My Goals for This Month
 
 Skills 
-• Build web pages that fit different screen sizes using basic HTML and CSS. 
+
+• Build web pages that fit different screen sizes using basic HTML and CSS.
+
 • Write JavaScript with confidence and fix errors using DevTools. 
+
 • Build React apps using components, state, and TypeScript. 
+
 • Style apps using Tailwind CSS and learn basic design (spacing, fonts, color). 
+
 • Build a Next.js app and put it on the internet.
 
 Habits 
